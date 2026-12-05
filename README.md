@@ -16,7 +16,7 @@ $$Итог = mathround \left[ 5 \times \left(\frac{Баллы \ за \ ДЗ}{М�
 | :-------- | :------- | :------------------------- | :------ |
 | Линейная регрессия | 1 ноября 2026 11:59 PM | [Kaggle](https://www.kaggle.com/t/8a91759646ac4abab38d14de8c22f712) | [Ссылка для сдачи](https://forms.gle/1aK9XkQfCo9mzv1q9) |
 | Классификация | 29 ноября 2026 11:59 PM | [Kaggle](https://www.kaggle.com/t/99cf2ccad4d64333a302df15ed56dcde) | TBA |
-| Нейросети | TBA | TBA | TBA |
+| Нейросети | 9 января 23:59 | [Kaggle](https://www.kaggle.com/t/0461f2c400194f9bb4b743a6a915713b) | TBA |
 
 Оценка за каждый контест Kaggle формируется по критериям
 - Преодоление бейзлайна на public - 1 балл
